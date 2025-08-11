@@ -1,0 +1,1 @@
+All this plugin does is memorize the players position and teleport to them when needed. 
